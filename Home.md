@@ -1,5 +1,16 @@
 Hello and welcome to Meet.
 
-[Follow this link to reach the Google Drive](https://drive.google.com/drive/folders/1C3KCKn_DvGmlkOQ8uwClIoJci1GMSSjB?usp=sharing)
+**Idea:** Social media site with basic functionality and minimal design. Focus on privacy with limited sharing (friends and family) and enabling physical meet ups. 
 
-[Team Discord channel](https://discord.gg/8GPGwJP)
+**Basic Functionality:**
+* Add friends to network
+* Create groups of friends for limited sharing capabilities
+* Encrypted direct messaging
+* Suggesting meet ups to friends directly or groups of friends. A meet up suggestion consists of a location, a description and optional photo(s).
+* (Photo sharing)
+
+**Resources:**
+* [Follow this link to reach the Google Drive](https://drive.google.com/drive/folders/1C3KCKn_DvGmlkOQ8uwClIoJci1GMSSjB?usp=sharing)
+* [Team Discord channel](https://discord.gg/8GPGwJP)
+
+
