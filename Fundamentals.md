@@ -6,3 +6,6 @@
 * Encrypted direct messaging
 * Suggesting meet ups to friends directly or groups of friends. A meet up suggestion consists of a location, a description and optional photo(s).
 
+**Additionally:**
+* Photo sharing
+
