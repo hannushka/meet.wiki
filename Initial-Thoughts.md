@@ -2,5 +2,5 @@
 
 **Basic Functionality:**
 * Encrypted DM 
-* Suggesting meet ups to friends or groups of friends
+* Suggesting meet ups to friends directly or groups of friends. A meet up suggestion consists of a location, a description and optional photo(s).
 
