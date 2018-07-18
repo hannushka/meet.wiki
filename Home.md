@@ -6,7 +6,7 @@ Hello and welcome to Meet.
 * Add friends to network
 * Create groups of friends for limited sharing capabilities
 * Encrypted direct messaging
-* Suggesting meet ups to friends directly or groups of friends. A meet up suggestion consists of a location, a description and optional photo(s).
+* Suggesting meet ups to friends directly or groups of friends. A meet up suggestion consists of a location, a time, a description and optional photo(s).
 * (Photo sharing)
 
 **Resources:**
