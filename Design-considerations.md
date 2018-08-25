@@ -1,6 +1,6 @@
 # Architecture
 
-* Use Phoenix backend with graph database (Neo4j) to model friends relations potentially in combination with Mongodb 
+* Use Phoenix backend with graph database (Neo4j) to model friends relations potentially in combination with Mongodb for User activity/feed and Event chats.
 
 # Implementation
 
